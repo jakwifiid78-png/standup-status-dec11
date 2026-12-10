@@ -2,6 +2,7 @@
 
 import os
 
+# Final entry text.
 LINE = (
     "Standup: yesterday shipped 400 lines nobody asked for, today deleting "
     "390 of them, blocked on a human who approved both with 'looks good'."
